@@ -1,7 +1,7 @@
 __pycache__/
 *.pyc
 *.csv
-!data/*.csv
 venv/
 .venv/
 env/
+data_mentah/
